@@ -1,0 +1,79 @@
+/* Design Yousef Miled - Pro & Clean */
+:root {
+    --main-blue: #0062ff;
+    --dark-blue: #001d4a;
+    --bg-light: #f8faff;
+    --text: #333;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--bg-light);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Nav */
+nav {
+    background: white;
+    padding: 1rem 0;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo { font-weight: 800; font-size: 1.5rem; color: var(--main-blue); }
+.links a { text-decoration: none; color: #666; margin-left: 20px; font-weight: 500; font-size: 0.9rem; }
+.links a:hover { color: var(--main-blue); }
+
+/* Header */
+.hero {
+    background: var(--dark-blue);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 { margin: 0; font-size: 3rem; letter-spacing: 2px; }
+
+/* Main Content */
+.container { max-width: 900px; margin: 40px auto; padding: 0 20px; background: white; padding: 40px; border-radius: 12px; }
+
+h2 { color: var(--dark-blue); border-left: 5px solid var(--main-blue); padding-left: 15px; }
+
+.main-img { width: 100%; border-radius: 8px; margin-top: 20px; }
+
+/* Table */
+.table-wrapper { margin: 30px 0; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th { background: var(--main-blue); color: white; padding: 12px; text-align: left; }
+td { padding: 12px; border-bottom: 1px solid #eee; }
+
+/* Button */
+.btn {
+    display: inline-block;
+    background: var(--main-blue);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.btn:hover { background: var(--dark-blue); }
+
+footer { text-align: center; padding: 40px; color: #999; font-size: 0.8rem; }
